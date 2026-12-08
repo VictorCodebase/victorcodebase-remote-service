@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 
 const FARM_PHOTO = "/meadow/IMG-20260830-WA0034 (1).jpg";
+const HERO = "/meadow/hero.png"
 const DATA_REPO = "https://github.com/VictorCodebase/meadow-ai-data";
 
 const SECTIONS = [
@@ -298,6 +299,14 @@ export default function MISArticle() {
                             <Stat
                                 value="3"
                                 label="field visit groups that redirected the product"
+                            />
+                        </div>
+                        <div className="relative w-full h-122 bg-gray-200 rounded-lg  overflow-hidden">
+                            <Image
+                                src={HERO}
+                                alt="Smallholder farmers explaining the realities of farming to the team"
+                                fill
+                                className="object-cover"
                             />
                         </div>
                     </div>
